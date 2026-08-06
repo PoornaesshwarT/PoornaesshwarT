@@ -1,4 +1,4 @@
-<img width="960" height="505" alt="image" src="https://github.com/user-attachments/assets/ce7cb977-f310-4688-9743-cc2891c24a45" /><h1 align="center">Hi there, I'm Poornaesshwar T 👋</h1>
+<h1 align="center">Hi there, I'm Poornaesshwar T 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA3F2&center=true&vCenter=true&width=650&lines=Electronics+Engineering+Undergraduate;VLSI+Design+%26+Technology;RTL+%7C+FPGA+%7C+ASIC+Design;Verilog+HDL+Enthusiast;Seeking+RTL%2FFPGA%2FASIC+Internships" alt="Typing SVG" />
