@@ -1,10 +1,6 @@
 <h1 align="center">Hi there, I'm Poornaesshwar T 👋</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B4B,100:2EA3F2&height=180&section=header&text=Poornaesshwar%20T&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=VLSI%20Design%20%26%20Technology%20%7C%20RTL%20%C2%B7%20FPGA%20%C2%B7%20ASIC&descAlignY=58&descSize=18" alt="Header banner" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA3F2&center=true&vCenter=true&width=650&lines=Electronics+Engineering+Undergraduate;VLSI+Design+%26+Technology;RTL+%7C+FPGA+%7C+ASIC+Design;Verilog+HDL+Enthusiast;Seeking+RTL%2FFPGA%2FASIC+Internships" alt="Typing SVG" />
 </p>
 
@@ -168,12 +164,6 @@ Leading the departmental technical community — coordinating workshops and even
 
 ---
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=PoornaesshwarT&theme=radical&no-frame=true&row=1&column=6" />
-</p>
-
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -186,9 +176,5 @@ Leading the departmental technical community — coordinating workshops and even
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA3F2,100:1A1B4B&height=120&section=footer" />
-</p>
 
 <p align="center"><i>Open to RTL / FPGA / ASIC design internships — let's build silicon together ⚡</i></p>
