@@ -1,180 +1,59 @@
-<h1 align="center">Hi there, I'm Poornaesshwar T 👋</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA3F2&center=true&vCenter=true&width=650&lines=Electronics+Engineering+Undergraduate;VLSI+Design+%26+Technology;RTL+%7C+FPGA+%7C+ASIC+Design;Verilog+HDL+Enthusiast;Seeking+RTL%2FFPGA%2FASIC+Internships" alt="Typing SVG" />
+  <img src="assets/banner.svg" width="100%" alt="Poornaesshwar T, VLSI Design and Technology undergraduate" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/poornaesshwar-t-a4a357340/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:tpoornaessh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/PoornaesshwarT"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Location-Chennai%2C%20Tamil%20Nadu%2C%20India-informational?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <a href="https://www.linkedin.com/in/poornaesshwar-t-a4a357340/"><img src="https://img.shields.io/badge/LinkedIn-0B1622?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:tpoornaessh@gmail.com"><img src="https://img.shields.io/badge/Email-0B1622?style=for-the-badge&logo=gmail&logoColor=D9A441" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=PoornaesshwarT&style=for-the-badge&color=2EA3F2&label=PROFILE+VIEWS" />
-</p>
+I’m an Electronics Engineering undergraduate (VLSI Design and Technology) at R.M.K. College of Engineering and Technology, graduating in 2028, CGPA 8.09. I design digital hardware in Verilog and SystemVerilog and implement it on FPGAs, with a strong interest in physical design and design verification.
 
----
+**Open to internships in RTL, FPGA and ASIC design.**
 
-### 🧠 About Me
+## ⚡ Hardware projects
 
-```yaml
-name: Poornaesshwar T
-role: Electronics Engineering Undergraduate — VLSI Design & Technology
-university: R.M.K. College of Engineering and Technology
-cgpa: 8.09 (Semester 5)
-graduation: Expected 2028
-location: Chennai, Tamil Nadu, India
-seeking: Internships in RTL / FPGA / ASIC Design
-currently:
-  - Writing synthesizable Verilog RTL and building verification testbenches
-  - Prototyping digital systems on PYNQ-Z2, Basys 3, and Nexys 4
-  - Leading EVOLVE VDAT, the departmental VLSI community under IEI
-```
-
----
-
-### 🛠️ Technical Skills
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**Hardware Design**
-![Verilog](https://img.shields.io/badge/Verilog%20HDL-3776AB?style=flat-square&logo=v&logoColor=white)
-![RTL](https://img.shields.io/badge/RTL%20Design-informational?style=flat-square)
-![FSM](https://img.shields.io/badge/FSM-informational?style=flat-square)
-![Logic Design](https://img.shields.io/badge/Sequential%20%26%20Combinational%20Logic-informational?style=flat-square)
-
-**Verification**
-![Verification](https://img.shields.io/badge/Functional%20Verification-informational?style=flat-square)
-![Testbench](https://img.shields.io/badge/Testbench%20Development-informational?style=flat-square)
-
-</td>
-<td valign="top" width="50%">
-
-**EDA Tools & Platforms**
-![Vivado](https://img.shields.io/badge/Xilinx%20Vivado-E31937?style=flat-square&logo=xilinx&logoColor=white)
-![Cadence](https://img.shields.io/badge/Cadence%20Virtuoso-1A73E8?style=flat-square)
-![PYNQ-Z2](https://img.shields.io/badge/PYNQ--Z2-orange?style=flat-square)
-![Basys3](https://img.shields.io/badge/Basys%203-orange?style=flat-square)
-![Nexys4](https://img.shields.io/badge/Nexys%204-orange?style=flat-square)
-
-**Embedded Systems**
-![Embedded C](https://img.shields.io/badge/Embedded%20C-00599C?style=flat-square&logo=c&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino%20Uno-00979D?style=flat-square&logo=arduino&logoColor=white)
-![RFID](https://img.shields.io/badge/RFID%20Systems-informational?style=flat-square)
-![Sensors](https://img.shields.io/badge/IR%20%26%20Ultrasonic%20Sensors-informational?style=flat-square)
-
-</td>
-</tr>
-</table>
-
----
-
-### 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🚆 FPGA-Based Smart Railway Platform Safety Monitoring System**
-<br><sub>Team of 4</sub>
-
-Designed a real-time FPGA safety architecture using IR and ultrasonic sensors to detect hazardous platform conditions. Implemented Verilog RTL logic on PYNQ-Z2 to process sensor inputs and trigger LED/buzzer alerts, verified through simulation and hardware testing.
-
-`Verilog` `PYNQ-Z2` `Sensors` `RTL`
-
-</td>
-<td width="50%" valign="top">
-
-**🔢 8-bit Arithmetic Logic Unit (ALU)**
-<br><sub>Individual Project</sub>
-
-Designed and synthesized an 8-bit ALU in Verilog HDL supporting arithmetic and logical operations with zero, carry, overflow, and negative flags. Developed testbenches and verified functionality via Vivado simulation.
-
-`Verilog` `Vivado` `Testbench`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**✖️ Parameterized Booth Multiplier**
-<br><sub>Team of 2</sub>
-
-Implemented the Booth multiplication algorithm in Verilog HDL, supporting parameterized signed multiplication with testbenches verifying correctness through Vivado simulation.
-
-`Verilog` `Booth Algorithm` `Vivado`
-
-</td>
-<td width="50%" valign="top">
-
-**📇 RFID-Based Attendance System**
-<br><sub>Team of 3</sub>
-
-Built an embedded attendance system using Arduino Uno, an MFRC522 RFID reader, and Embedded C, with an LCD display for real-time identification feedback — reducing manual recording errors.
-
-`Arduino` `Embedded C` `RFID`
-
-</td>
-</tr>
-</table>
-
----
-
-### 🎓 Training & Internships
-
-| Program | Institution | Duration |
+| Project | What I built | Tools |
 |---|---|---|
-| Summer Training Program on VLSI Design (STPVD-2026) | IIIT Allahabad | Jun – Jul 2026 |
-| Online Internship in RTL Design using Verilog HDL | NIELIT Virtual Academy | Jan – Feb 2026 (6 Weeks) |
+| [**8-bit signed Booth multiplier**](https://github.com/PoornaesshwarT/Booth-Multiplier) | 16-bit product, datapath with a Moore FSM controller. Tested positive, negative, zero and boundary cases in simulation and on hardware. | Verilog, Vivado, Nexys 4 DDR |
+| [**4×4 Wallace tree multiplier**](https://github.com/PoornaesshwarT/Wallace-Tree-Multiplier) | Low-power design using half and full adders, with operand isolation to reduce switching activity. | Verilog |
+| [**8-bit ALU**](https://github.com/PoornaesshwarT/8-bit-ALU) | Arithmetic, logical and shift operations with Zero, Carry, Overflow and Negative flags. Verified with a randomized testbench. | Verilog, Vivado |
+| **Smart railway platform safety monitor** (team of 4) | IR and ultrasonic sensing of platform hazards, with LED and buzzer alerts. | Verilog, PYNQ-Z2 |
+| **RFID attendance system** (team of 3) | MFRC522 card reader with live LCD feedback. | Embedded C, Arduino Uno |
 
----
+## 🌱 Beyond hardware
 
-### 🏅 Leadership
+[**ArmAgri-Bharat**](https://github.com/PoornaesshwarT/ArmAgri-Bharat): an offline edge-AI app for plant disease detection and farmer advice in India. It runs MobileNetV3-Large on the device with ARM NEON/XNNPACK acceleration.
 
-**Head — EVOLVE VDAT**, Institution of Engineers (India) (IEI)
-<br>Dept. of Electronics Engineering (VLSI Design & Technology), R.M.K. College of Engineering and Technology
+## 🛠️ Skills
 
-Leading the departmental technical community — coordinating workshops and events with faculty and student teams to advance learning in RTL Design, FPGA, and VLSI.
+| Area | Skills |
+|---|---|
+| HDL | Verilog, SystemVerilog |
+| Design and verification | RTL design, FSMs, testbench development, functional verification, UVM (exposure) |
+| EDA tools | Xilinx Vivado, Cadence Virtuoso |
+| FPGA boards | PYNQ-Z2, Basys 3, Nexys 4 DDR |
+| Programming | C++, Python, Embedded C |
 
----
+## 🎓 Training and internships
 
-### 📜 Certifications
+| Program | Where | When |
+|---|---|---|
+| Summer Training Program on VLSI Design (STPVD-2026): CMOS layout in Virtuoso, RTL and FPGA flow | IIIT Allahabad | Jun – Jul 2026 |
+| Online internship in RTL design using Verilog HDL | NIELIT Virtual Academy | Jan – Feb 2026 |
 
-- Verilog Language and Application v29.0 — Cadence Design Systems
-- Semiconductor 101 v2.0 — Cadence Design Systems
-- Introduction to Electronic Design Automation v1.0 — Cadence Design Systems
-- Digital Design with Verilog — NPTEL
-- VLSI Design with AI: Basics to Advanced — Internshala Trainings
+## 🏆 Achievements
 
----
+- **Top 5 of 30 teams**, E-CADATHON, IMPULSE 2026, Chennai Institute of Technology
+- **Top 10 of 75 teams**, SENSE-A-THON, DESIGN-A-THON 2026, VIT Vellore
+- **MSME final round**, shortlisted from about 170 submitted ideas
 
-### 🏆 Achievements
+## 📜 Certifications
 
-🥇 **Finalist** — E-CADATHON, IMPULSE 2026, Chennai Institute of Technology
+- **Cadence:** Verilog Language and Application v29.0, Semiconductor 101 v2.0, Introduction to Electronic Design Automation v1.0
+- **NPTEL:** Digital Design with Verilog, VLSI Design Flow: RTL to GDS
+- **Internshala:** VLSI Design with AI: Basics to Advanced
 
----
+## 🤝 Leadership
 
-### 🎯 Areas of Interest
-
-`RTL Design` · `FPGA Design` · `Digital IC Design` · `ASIC Design` · `Functional Verification` · `Physical Design`
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PoornaesshwarT&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165" />
-  <img src="https://streak-stats.demolab.com?user=PoornaesshwarT&theme=radical&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PoornaesshwarT&layout=compact&theme=radical&hide_border=true" height="165" />
-</p>
-
----
-
-<p align="center"><i>Open to RTL / FPGA / ASIC design internships — let's build silicon together ⚡</i></p>
+**Head, EVOLVE VDAT** (Institution of Engineers, India). I coordinate workshops and events on RTL design, FPGA and VLSI for my department.
